@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disease Prediction - About</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .about-section {
+            background-color: #f8f9fa;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .section-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        .tech-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            color: #667eea;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            padding: 10px 25px;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">Disease Prediction</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/predict/">Predict</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/about/">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <div class="about-section">
+            <div class="section-header text-center">
+                <h2 class="mb-0">About This Project</h2>
+            </div>
+            
+            <div class="row mb-5">
+                <div class="col-lg-12">
+                    <h3>Disease Prediction System</h3>
+                    <p>This web application uses machine learning to predict diseases based on patient data and symptoms. The system analyzes input data using a trained model to provide accurate predictions with confidence scores.</p>
+                    
+                    <p>The specific disease(s) this system predicts will be determined by the dataset provided. Once the dataset is analyzed, this page will be updated with more detailed information about:</p>
+                    
+                    <ul>
+                        <li>The specific disease(s) being predicted</li>
+                        <li>The key factors and symptoms used in prediction</li>
+                        <li>The accuracy and reliability of the predictions</li>
+                        <li>How to interpret the results</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="row mb-5">
+                <div class="col-lg-12">
+                    <h3>How It Works</h3>
+                    <p>The disease prediction system works through the following process:</p>
+                    
+                    <ol>
+                        <li><strong>Data Collection:</strong> Users input their medical information through a user-friendly form.</li>
+                        <li><strong>Data Processing:</strong> The system preprocesses the input data to match the format used during model training.</li>
+                        <li><strong>Prediction:</strong> The machine learning model analyzes the processed data to make a prediction.</li>
+                        <li><strong>Result Presentation:</strong> The system displays the prediction result along with a confidence score.</li>
+                    </ol>
+                </div>
+            </div>
+            
+            <div class="row mb-5">
+                <div class="col-lg-12">
+                    <h3>Technologies Used</h3>
+                </div>
+                
+                <div class="col-md-3 text-center mb-4">
+                    <div class="tech-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h5>Python</h5>
+                    <p class="text-muted">Core programming language</p>
+                </div>
+                
+                <div class="col-md-3 text-center mb-4">
+                    <div class="tech-icon">
+                        <i class="fab fa-django"></i>
+                    </div>
+                    <h5>Django</h5>
+                    <p class="text-muted">Web framework</p>
+                </div>
+                
+                <div class="col-md-3 text-center mb-4">
+                    <div class="tech-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h5>Scikit-learn</h5>
+                    <p class="text-muted">Machine learning library</p>
+                </div>
+                
+                <div class="col-md-3 text-center mb-4">
+                    <div class="tech-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h5>Pandas</h5>
+                    <p class="text-muted">Data manipulation</p>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="/predict/" class="btn btn-primary btn-lg">Try the Prediction Tool</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p>© 2025 Disease Prediction System | Powered by Django and Machine Learning</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>
